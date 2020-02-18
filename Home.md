@@ -1,7 +1,7 @@
 #夜色迷离地址发布页：
-## [点击访问最新地址](http://www.fvfv10.com/?fby)
-## [点击访问最新地址](http://www.fvfv10.com/?fby)
-## [点击访问最新地址](http://www.fvfv10.com/?fby)
+## [点击访问最新地址](http://www.fvfv26.com/?fby)
+## [点击访问最新地址](http://www.fvfv26.com/?fby)
+## [点击访问最新地址](http://www.fvfv26.com/?fby)
 
 ***
 ### 请收藏此页面，如果打不开立刻联系管理员
